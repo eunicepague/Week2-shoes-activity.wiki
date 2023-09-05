@@ -1,1 +1,1 @@
-[[https://eunicepague.github.io/Week2-shoes-activity/](https://eunicepague.github.io/Week2-shoes-activity/)](https://eunicepague.github.io/Week2-shoes-activity/)
+[https://eunicepague.github.io/Week2-shoes-activity/](https://eunicepague.github.io/Week2-shoes-activity/)
